@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005230-C5B1-Erdos1097ThreeTermProgressionPositiveDifferenceBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4a63b81096ca61f0780e7e055f45b6cd015aa660f0aec6555dfd41e00be6716b",
+      "source": {
+        "revision": "46da3c8ee89611dea9d6fd7afd463fe8daed3acb",
+        "path": "README.md",
+        "sha256": "a017443e3320f13756ece27257d78c99ca3886c0945fe582238b6bb77a71a48d",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Problem 89:27, printed and PDF page 14, final clause “and this may be best possible”.",
+        "prior_credit": "The session notes credit Erdős and Imre Ruzsa with an explicit lower bound and Erdős and Joel Spencer with a probabilistic lower bound. Koishi Chan connected the question to Bourgain’s sums–differences problem. Marius Lemm’s three-projection counterexamples imply a negative answer. Moritz Firsching recorded a direct formal disproof in Formal Conjectures."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a real constant $C>0$ such that every finite set $A\\subseteq\\mathbb{Z}$ satisfies\n$$\n|D_+(A)|\\le C\\,|A|^{3/2}?\n$$",
+          "title": "Erdős Problem 1097 on an upper bound for distinct positive differences of three-term arithmetic progressions",
+          "value": "The formal statement isolates Erdős’s proposed upper bound and makes the quantifier on the uniform constant explicit. It counts the positive differences realized by three-term arithmetic progressions in arbitrary finite sets of integers."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $C>0$，使得每个有限整数集 $A\\subseteq\\mathbb{Z}$ 都满足\n$$\n|D_+(A)|\\le C\\,|A|^{3/2}?\n$$",
+          "title": "Erdős 第 1097 题中的三项等差数列不同正公差数的上界",
+          "value": "这条形式化命题明确了 Erdős 所猜测的上界及常数的统一性，并对任意有限整数集中三项等差数列所实现的不同正公差计数。"
+        }
+      }
+    }
+  }
 }
